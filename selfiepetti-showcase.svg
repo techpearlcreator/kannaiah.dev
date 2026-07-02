@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1200" viewBox="0 0 960 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Selfie Petti website showcase</title>
+  <desc id="desc">A branded event photo booth illustration for the Selfie Petti project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#43196f"/>
+      <stop offset="0.55" stop-color="#8d2a8f"/>
+      <stop offset="1" stop-color="#f08a5d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-opacity=".3"/></filter>
+  </defs>
+  <rect width="960" height="1200" rx="54" fill="url(#bg)"/>
+  <circle cx="765" cy="160" r="250" fill="url(#glow)" opacity=".42"/>
+  <circle cx="150" cy="980" r="310" fill="url(#glow)" opacity=".2"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".2">
+    <circle cx="115" cy="150" r="62"/><circle cx="115" cy="150" r="88"/>
+    <path d="M690 1040c54-89 120-89 174 0M717 1040c39-59 81-59 120 0"/>
+  </g>
+  <text x="70" y="112" fill="#fff" font-family="Arial, sans-serif" font-weight="700" font-size="27" letter-spacing="8">CLIENT PROJECT</text>
+  <text x="70" y="224" fill="#fff" font-family="Georgia, serif" font-weight="700" font-size="92">SELFIE</text>
+  <text x="70" y="310" fill="#ffd76e" font-family="Georgia, serif" font-style="italic" font-size="92">PETTI</text>
+  <text x="74" y="354" fill="#fff" opacity=".78" font-family="Arial, sans-serif" font-size="22" letter-spacing="5">MEMORIES THAT STAY</text>
+  <g transform="translate(120 430)" filter="url(#shadow)">
+    <rect width="720" height="520" rx="34" fill="#fdf8f3"/>
+    <rect x="28" y="28" width="664" height="402" rx="23" fill="#25123f"/>
+    <rect x="50" y="50" width="620" height="358" rx="16" fill="url(#bg)"/>
+    <circle cx="360" cy="214" r="116" fill="none" stroke="#ffd76e" stroke-width="24"/>
+    <circle cx="360" cy="214" r="76" fill="#fff" fill-opacity=".16"/>
+    <circle cx="360" cy="214" r="35" fill="#fff" fill-opacity=".9"/>
+    <path d="M184 360c44-72 92-72 136 0M425 350c58-94 122-94 180 0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="200" cy="136" r="22" fill="#ffd76e"/><circle cx="540" cy="112" r="16" fill="#f7a8cb"/>
+    <rect x="238" y="458" width="244" height="18" rx="9" fill="#43196f" opacity=".16"/>
+  </g>
+  <g transform="translate(70 1050)" font-family="Arial, sans-serif" font-size="22" font-weight="700">
+    <rect width="190" height="58" rx="29" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-opacity=".35"/><text x="32" y="37" fill="#fff">REACT</text>
+    <rect x="208" width="190" height="58" rx="29" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-opacity=".35"/><text x="252" y="37" fill="#fff">PHP</text>
+    <rect x="416" width="190" height="58" rx="29" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-opacity=".35"/><text x="448" y="37" fill="#fff">MYSQL</text>
+  </g>
+</svg>
