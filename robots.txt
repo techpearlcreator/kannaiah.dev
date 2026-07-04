@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://techpearlcreator.github.io/kannaiah.dev/sitemap.xml
